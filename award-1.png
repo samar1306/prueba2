@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+:root{
+	--menu-hover:#cd9b33;
+	--color-general:#666;
+	--color-titulos:#000;
+	--fondo-footer:#22202e;
+	--color-footer: #CCC;
+}
+body{
+	font-size: 14px;
+}
+header{
+	background-color: #fff;
+	padding: 5px 0;
+	box-shadow: 0px 0px 5px 10px #f2f2f2;
+}
+h1{
+	font-family: "Kaushan Script", cursive;
+	color: var(--color-titulos);
+}
+p{
+	font-family: "Lora", serif;
+	font-weight: 600;
+	color: var(--color-general);
+}
+#delicieux{
+	padding: 40px 0;
+}
+#delicieux h3{
+	font-family: "Lora", serif;
+	text-transform: uppercase;
+	font-size: 18px;
+	font-weight: 600;
+	padding:10px 0 40px;
+}
+#delicieux h6{
+	font-family: "Lora", serif;
+	text-transform: uppercase;
+	font-size: 16px;
+	font-weight: 900;
+	padding-top: 10px;
+	color: var(--color-titulos);
+}
+#intro{
+	padding:40px 50px 0;
+	text-align: center;
+}
+#intro h5{
+	font-family: "Lora", serif;
+	font-size: 18px;
+	font-weight: 600;
+}
+footer #copyright{
+	background-color: #000;
+	color: #fff;
+	padding: 20px 0;
+	text-align: center;
+}
+
+.btn{
+	margin-top: 10px;
+	align-items: center;
+	letter-spacing: 1px;
+	border: 2px solid rgba(205,132,0,1.00);
+	border-radius: 20px;
+	padding: 10px 50px;
+	font-size: 14px;
+	font-weight: 600;
+	color: rgba(205,132,0,1.00);
+}
+
+
+.carousel-control-next-icon,.carousel-control-prev-icon{
+	border: 0;
+	border-radius: 0;
+	padding: 10px 10px;
+	color: white;
+}
